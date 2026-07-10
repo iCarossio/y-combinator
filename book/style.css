@@ -223,7 +223,12 @@ hr {
   font-weight: 500;
 }
 .cover__edition {
-  position: absolute; top: 4.05in; right: 0.55in;
+  position: absolute; top: 4.78in; left: 0.55in; right: 0.55in;
+  font-size: 8.5pt;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--yc-deep);
 }
 .cover__author {
   position: absolute; bottom: 1.15in; left: 0.55in; right: 0.55in;

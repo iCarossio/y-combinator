@@ -150,6 +150,7 @@ const cover = `
   </div>
   <div class="cover__title">${esc(cfg.title)}<span class="hl">${esc(cfg.titleHighlight)}</span></div>
   <div class="cover__subtitle">${esc(cfg.subtitle)}</div>
+  <div class="cover__edition">${esc(cfg.edition)}</div>
   <div class="cover__author">
     <img src="${cfg.authorPhoto}" alt="${esc(cfg.author)}"/>
     <div class="who">${esc(cfg.author)}<span>${esc(cfg.authorTagline)}</span></div>
@@ -204,7 +205,7 @@ const backcover = `
     <span>Written by the co-founder &amp; CTO of</span>
     <img src="${cfg.escapeLogo}" alt="Escape"/>
   </div>
-  <div class="backcover__foot">${esc(cfg.website)}</div>
+  <div class="backcover__foot">${esc(cfg.website)} &middot; ${esc(cfg.edition)}</div>
 </section>`;
 
 // ---- Full document ---------------------------------------------------------
