@@ -51,6 +51,26 @@ On top of these, YC looks hard at **traction and momentum**, and momentum matter
 
 If you're ever in doubt or feel trapped, whatever the question, go back to the customer (or to a specific customer conversation) and build a logical line of reasoning that answers the question starting from something connected to the customer. But returning to the customer is a way to *reason*, not a way to *dodge*: still answer the actual question that was asked (see the interview section).
 
+<!-- chapter: The Team Still Matters -->
+
+A question I get a lot: in an AI-native world, do you still need a technical or product person on the founding team? Yes. YC still likes teams with at least one engineer or deeply technical product builder. AI makes small teams much more powerful, but it does not remove the need for someone who can judge technical tradeoffs, ship, debug, and understand what is actually possible.
+
+More broadly, team risk is one of the first things investors evaluate. They are not only asking whether the idea is good; they are asking whether this exact group of people can survive the stress of building it. Cofounder conflict kills a lot of startups. If your team looks fragile, unclear, or randomly assembled, that creates doubt even if the idea is strong.
+
+The best signal is a team that has already done hard things together: nailed CTFs or hackathons, survived some intense project, built a product, shipped research, worked at the same company, or sold to customers. The second-best signal is that you have known each other long enough for the relationship to be credible. If you met three weeks ago on a cofounder matching platform, you need to work harder to show why this is not a temporary arrangement.
+
+Solo founders can get in, but the bar is usually higher. Startups require convincing people constantly: cofounders, users, candidates, journalists, investors. If you cannot convince even one strong person to join you at the beginning, investors will wonder whether you can convince the next hundred people later. If you apply solo, compensate with unusually strong founder-market fit, technical ability, traction, or proof that you can execute without waiting for anyone.
+
+<!-- chapter: Show That You Have an AI Operating System -->
+
+YC partners have explicitly told me they look for companies with strong, modern AI processes. This does not mean saying "we use AI" in the application. It means showing that your company has an actual operating system for using AI to learn, build, and decide faster than the average startup.
+
+There are two separate layers. For coding, you should know how to use Claude or Codex with an agentic harness like [gstack](https://github.com/garrytan/gstack): specs, implementation, review, QA, documentation, and parallel engineering work. For company memory, you should understand the [Company Brain](https://www.ycombinator.com/rfs#company-brain) idea: OpenClaw or Hermes connected to [gBrain](https://github.com/garrytan/gbrain), so customer calls, emails, Slack threads, tickets, decisions, and product context become structured knowledge that agents can reuse.
+
+This is a real signal because YC reads thousands of applications with similar ideas. The team that can show a faster learning loop is more credible than the team that just claims it will execute well. "We talked to 20 customers" is good. "Every customer call is ingested into our company brain, tagged by persona and pain point, connected to the relevant tickets, and used to generate the next product experiment" is much better.
+
+Does your product itself need to use AI? Not necessarily. That depends on the problem, market, and technical surface. But if two companies are otherwise similar, the more technically innovative and operationally AI-native one is more likely to look like the stronger bet. YC is still a technical organization. The point is broader than adding an AI feature: prove that you are building a state-of-the-art company, not just a normal company with ChatGPT open in another tab.
+
 <!-- chapter: Make It Understandable in Two Minutes, but Deep -->
 
 Answer every long-text question the same way:

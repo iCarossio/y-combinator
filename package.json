@@ -1,6 +1,6 @@
 {
   "name": "yc-application-guide",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "How to Get Into Y Combinator — a typeset book built from Markdown.",
   "type": "module",
