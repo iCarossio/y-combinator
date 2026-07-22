@@ -1,8 +1,8 @@
 {
   "name": "yc-application-guide",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "private": true,
-  "description": "How to Get Into Y Combinator — a typeset book built from Markdown.",
+  "description": "A Markdown-based typeset book on how to get into Y Combinator.",
   "type": "module",
   "scripts": {
     "build": "node book/build.mjs",

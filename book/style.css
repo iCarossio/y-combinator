@@ -1,5 +1,5 @@
 /* ============================================================================
-   How to Get Into Y Combinator — book stylesheet
+   How to Get Into Y Combinator: book stylesheet
    Classic trade-paperback typography, rendered to PDF by Paged.js.
    ========================================================================== */
 
@@ -351,7 +351,7 @@ hr {
   margin-top: 1em; font-family: var(--sans); font-size: 9.5pt;
   font-weight: 600; color: var(--yc-deep); text-align: left; text-indent: 0;
 }
-/* the bio paragraph is the opening one — suppress the drop cap here */
+/* the bio paragraph is the opening one, so suppress the drop cap here */
 .aboutauthor .body > p:first-of-type::first-letter { all: unset; }
 .aboutauthor .body > p:first-of-type { text-indent: 0; }
 

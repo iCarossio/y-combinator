@@ -1,5 +1,5 @@
 // ============================================================================
-// build.mjs — turn book/content.md into a typeset PDF via Paged.js.
+// build.mjs: turn book/content.md into a typeset PDF via Paged.js.
 //
 //   node book/build.mjs
 //
@@ -86,14 +86,14 @@ for (const n of nodes) {
     <span class="chapter__num">${chapterNo}</span>
     <h2 class="chapter__title">${esc(n.title)}</h2>
   </header>
-  <div class="body">${bodyHtml}${ctaBox}</div>
+  <div class="body">${bodyHtml}</div>
 </section>`;
   } else if (n.type === "closing") {
     toc.push({ kind: "front", title: n.title, id });
     html += `
 <section class="matter" id="${id}">
   <header class="matter__head"><h2 class="matter__title">${esc(n.title)}</h2></header>
-  <div class="body">${bodyHtml}</div>
+  <div class="body">${bodyHtml}${ctaBox}</div>
 </section>`;
   } else if (n.type === "author") {
     toc.push({ kind: "front", title: n.title, id });

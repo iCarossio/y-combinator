@@ -86,9 +86,38 @@ If you remember one thing, remember this: vague founders lose, specific founders
 
 "We talked to customers and there's strong demand" is worthless; it's what everyone writes. Compare: "I spoke to 14 heads of security; 9 said they currently solve this with a spreadsheet and a contractor; 2 are already paying us $X/month." The second version proves the problem, the persona, the willingness to pay, and your work ethic in one sentence. Every pillar of the framework above gets sharper when you replace adjectives ("huge market," "strong traction," "great team") with concrete numbers, names, and facts. When in doubt, add a specific.
 
+<!-- part: The Interview -->
+
+<!-- chapter: Map the Question Space: Don't Memorize -->
+
+The interview is short (around 10 minutes), fast, and highly repetitive: nearly every question is probing the same things (the pillars of the PMF framework above). So map the space. Feed your application to ChatGPT or Claude and have it generate the likely questions and the hardest follow-ups, then make sure you genuinely *know* the answer to each: the numbers, the customer stories, the reasoning.
+
+The trap is over-rehearsing. The interview is deliberately designed to break scripted answers, and partners can hear a memorized pitch instantly; it reads as a red flag, not preparation. Worse, a rehearsed founder answers the question they prepared instead of the one they were asked. So use the prep to find the *gaps in your knowledge*, not to produce canned lines. What's actually being tested is whether you can think and speak about your own business faster and more specifically than anyone else in the room, and you can only do that if you know it cold, not if you've memorized a paragraph.
+
+<!-- chapter: Make Sure You Understand the Question -->
+
+When necessary, don't hesitate to say things like:
+
+- "It seems like you want to know whether…"
+- "To make sure I'm relevant, can you confirm you're asking about…?"
+
+(See Chris Voss, [*Never Split the Difference*](https://www.blackswanltd.com/never-split-the-difference).)
+
+<!-- chapter: When Trapped, Return to the Customer -->
+
+Leave nothing to chance:
+
+- Whatever happens, come back to the pillars above.
+- If you feel trapped, return to the customer, and above all, don't rush into a weak answer (see the PMF framework above).
+- Reasoning from the customer keeps your *content* sound, but it won't save you from *behavioral* red flags. You can still hurt yourself by dodging a direct question, talking over your cofounder, freezing, or hiding bad numbers. So: answer the actual question directly and fast, *then* anchor it in the customer. The framework is your compass, not a place to hide.
+
+<!-- part: Recommendations -->
+
 <!-- chapter: Get Recommendations -->
 
 Being recommended seems to be a small plus, not a requirement. But if you get recommendations, optimize for *quality*, not volume. The official form (below) explicitly asks how well the recommender knows you and rates you on a strength scale, so the team can read straight through a pile of weak "worth a look" recs from people who barely know you. One strong recommendation from someone who has actually worked with you and rates you a 3 or 4 beats five lukewarm ones. Spend your effort getting a couple of credible, close, enthusiastic alumni to vouch for you specifically.
+
+One constraint that's easy to miss: the recommendation form below can only be submitted by a **YC alumnus**. It isn't open to any well-connected contact; the person vouching for you needs to have actually gone through YC themselves. So be deliberate about who you ask: a founder from a past batch who genuinely knows your work will move the needle far more than an impressive name who has never been through the program.
 
 Recommendations can be linked to your application even after the deadline.
 
@@ -121,31 +150,6 @@ Did the applicant ask you for this recommendation?
 
 Comments (make sure to tell us how you know the founder(s)):
 ```
-
-<!-- part: The Interview -->
-
-<!-- chapter: Map the Question Space: Don't Memorize -->
-
-The interview is short (around 10 minutes), fast, and highly repetitive: nearly every question is probing the same things (the pillars of the PMF framework above). So map the space. Feed your application to ChatGPT or Claude and have it generate the likely questions and the hardest follow-ups, then make sure you genuinely *know* the answer to each: the numbers, the customer stories, the reasoning.
-
-The trap is over-rehearsing. The interview is deliberately designed to break scripted answers, and partners can hear a memorized pitch instantly; it reads as a red flag, not preparation. Worse, a rehearsed founder answers the question they prepared instead of the one they were asked. So use the prep to find the *gaps in your knowledge*, not to produce canned lines. What's actually being tested is whether you can think and speak about your own business faster and more specifically than anyone else in the room, and you can only do that if you know it cold, not if you've memorized a paragraph.
-
-<!-- chapter: Make Sure You Understand the Question -->
-
-When necessary, don't hesitate to say things like:
-
-- "It seems like you want to know whether…"
-- "To make sure I'm relevant, can you confirm you're asking about…?"
-
-(See Chris Voss, [*Never Split the Difference*](https://www.blackswanltd.com/never-split-the-difference).)
-
-<!-- chapter: When Trapped, Return to the Customer -->
-
-Leave nothing to chance:
-
-- Whatever happens, come back to the pillars above.
-- If you feel trapped, return to the customer, and above all, don't rush into a weak answer (see the PMF framework above).
-- Reasoning from the customer keeps your *content* sound, but it won't save you from *behavioral* red flags. You can still hurt yourself by dodging a direct question, talking over your cofounder, freezing, or hiding bad numbers. So: answer the actual question directly and fast, *then* anchor it in the customer. The framework is your compass, not a place to hide.
 
 <!-- closing: Any Questions? -->
 

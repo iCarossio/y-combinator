@@ -2,7 +2,7 @@
   "title": "How to Get Into",
   "titleHighlight": "Y Combinator",
   "subtitle": "A methodical, reverse-engineered and brutally honest guide to the application and the interview",
-  "edition": "Edition 1.1.0",
+  "edition": "Edition 1.2.0",
   "author": "Antoine Carossio",
   "authorTagline": "Co-founder & CTO of Escape · YC W23",
   "authorCredentials": "Forbes 30 Under 30 · École Polytechnique × HEC Paris · ex-Apple AI Researcher · RSA / Black Hat / DEF CON speaker",
@@ -17,7 +17,7 @@
   "contactUrl": "https://caross.io/contact/",
   "cta": {
     "title": "Want a second pair of eyes?",
-    "text": "Follow me on LinkedIn and send me a message, or reach out through my contact page. I give founders direct mentoring on their YC application and write recommendations for the ones I work closely with.",
+    "text": "Follow me on LinkedIn and send me a message, or reach out through my contact page. I give founders direct mentoring on their YC application. I'm also a YC alum myself (W23), and I write recommendations for anyone smart with a well-written application that follows this guide. If that's you, use the template from the previous chapter: fill in your own answers and send them my way.",
     "action": "linkedin.com/in/acarossio"
   },
   "spineSeries": "A Founder's Field Guide",

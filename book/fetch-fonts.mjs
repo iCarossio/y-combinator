@@ -30,7 +30,7 @@ for (const [pkg, src, dst] of FILES) {
   const from = resolve(root, "node_modules", pkg, "files", src);
   const to = resolve(out, dst);
   if (!existsSync(from)) {
-    console.error(`! missing ${from} — run \`npm install\` first`);
+    console.error(`! missing ${from}, run \`npm install\` first`);
     process.exit(1);
   }
   copyFileSync(from, to);
