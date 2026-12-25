@@ -26,7 +26,7 @@ const md = new MarkdownIt({ html: false, typographer: true, linkify: false });
 // Markers:  <!-- frontmatter: Title -->  <!-- part: Title -->
 //           <!-- chapter: Title -->      <!-- closing: Title -->
 const raw = readFileSync(resolve(__dirname, "content.md"), "utf8");
-const marker = /<!--\s*(frontmatter|part|chapter|closing|author|escape)\s*:\s*([^>]*?)\s*-->/g;
+const marker = /<!--\s*(frontmatter|part|chapter|closing|author)\s*:\s*([^>]*?)\s*-->/g;
 
 const nodes = [];
 let m, last = null, idx = 0;
@@ -40,15 +40,6 @@ cuts.forEach((c, i) => {
 
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
-
-// Recurring call-to-action callout (drives readers to the author's LinkedIn and contact page).
-const ctaBox = cfg.cta
-  ? `<aside class="cta">
-  <div class="cta__title">${esc(cfg.cta.title)}</div>
-  <p class="cta__text">${esc(cfg.cta.text)}</p>
-  <div class="cta__action"><span class="cta__in">in</span><a href="${esc(cfg.linkedinUrl)}">${esc(cfg.cta.action)}</a>${cfg.contactUrl ? `<span class="cta__contact"><a href="${esc(cfg.contactUrl)}">${esc(cfg.contact)}</a></span>` : ""}</div>
-</aside>`
-  : "";
 
 // ---- Build body HTML + collect TOC ----------------------------------------
 let chapterNo = 0;
@@ -93,7 +84,7 @@ for (const n of nodes) {
     html += `
 <section class="matter" id="${id}">
   <header class="matter__head"><h2 class="matter__title">${esc(n.title)}</h2></header>
-  <div class="body">${bodyHtml}${ctaBox}</div>
+  <div class="body">${bodyHtml}</div>
 </section>`;
   } else if (n.type === "author") {
     toc.push({ kind: "front", title: n.title, id });
@@ -110,16 +101,6 @@ for (const n of nodes) {
   </div>
   <div class="body"><p>${esc(cfg.authorBio)}</p>${bodyHtml}
     <p class="author-links">${esc(cfg.website)}</p>
-  </div>
-</section>`;
-  } else if (n.type === "escape") {
-    toc.push({ kind: "front", title: n.title, id });
-    html += `
-<section class="matter aboutescape" id="${id}">
-  <header class="matter__head"><h2 class="matter__title">${esc(n.title)}</h2></header>
-  <div class="escape-mark"><img src="${cfg.escapeLogo}" alt="Escape"/></div>
-  <div class="body escape-body"><p>${esc(cfg.escapeBlurb)}</p>${bodyHtml}
-    <p class="escape-cta">escape.tech</p>
   </div>
 </section>`;
   }
@@ -155,10 +136,6 @@ const cover = `
     <img src="${cfg.authorPhoto}" alt="${esc(cfg.author)}"/>
     <div class="who">${esc(cfg.author)}<span>${esc(cfg.authorTagline)}</span></div>
   </div>
-  <div class="cover__escape">
-    <span>Written by the co-founder &amp; CTO of</span>
-    <img src="${cfg.escapeLogo}" alt="Escape"/>
-  </div>
 </section>`;
 
 const titlepage = `
@@ -173,7 +150,9 @@ const titlepage = `
 const copyright = `
 <section class="copyright">
   <p><strong>${esc(cfg.title)} ${esc(cfg.titleHighlight)}</strong> &mdash; ${esc(cfg.edition)}.</p>
-  <p>Copyright &copy; ${esc(cfg.year)} ${esc(cfg.author)}. All rights reserved.</p>
+  <p>Copyright &copy; ${esc(cfg.year)} ${esc(cfg.author)}. Licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC&nbsp;BY-NC-SA&nbsp;4.0</a>: you can share, translate, and adapt this book for non-commercial purposes, as long as you credit the author, indicate your changes, and keep the same license.</p>
+  <p>The license does not cover the author's photo, third-party names and logos, or quoted passages.</p>
+  <p>Source and latest version: <a href="${esc(cfg.repoUrl)}">${esc(cfg.repo)}</a></p>
   <p>This guide reflects the author's personal observations and experience as a YC&nbsp;W23 founder. It is not affiliated with, endorsed by, or representative of Y&nbsp;Combinator. The Y&nbsp;Combinator name and logo are property of their respective owner and used here for reference only.</p>
   <p>Written by ${esc(cfg.author)} &middot; ${esc(cfg.website)}</p>
   <p>Typeset from Markdown with Paged.js. Set in EB&nbsp;Garamond and Inter.</p>
@@ -199,13 +178,9 @@ const backcover = `
   </div>
   <div class="backcover__author">
     <img src="${cfg.authorPhoto}" alt="${esc(cfg.author)}"/>
-    <p><strong>${esc(cfg.author)}</strong> is the co-founder &amp; CTO of Escape (YC&nbsp;W23, $18M Series A), a Forbes 30 Under 30 honoree, and a speaker on AI &amp; cybersecurity at RSA, Black Hat, and DEF CON. He went through YC in W23 and has since coached founders into the batch.</p>
+    <p><strong>${esc(cfg.author)}</strong> is the co-founder &amp; CTO of Escape. He went through YC in the W23 batch and has since mentored startups that were admitted.</p>
   </div>
-  <div class="backcover__brand">
-    <span>Written by the co-founder &amp; CTO of</span>
-    <img src="${cfg.escapeLogo}" alt="Escape"/>
-  </div>
-  <div class="backcover__foot">${esc(cfg.website)} &middot; ${esc(cfg.edition)}</div>
+  <div class="backcover__foot"><a href="${esc(cfg.repoUrl)}">Free to read and share. Star it at ${esc(cfg.repo)}</a></div>
 </section>`;
 
 // ---- Full document ---------------------------------------------------------

@@ -2,7 +2,7 @@
 
 ### Who am I?
 
-I'm [Antoine Carossio](https://caross.io), co-founder and CTO of [Escape](https://escape.tech), the AI-native offensive security platform. I went through Y Combinator in the **W23** batch and took Escape from zero to 100+ enterprise customers and an **$18M Series A** led by Balderton Capital. Before Escape I was an AI researcher at Apple and a penetration tester for the French Ministry for the Armed Forces; I hold a double master's from École Polytechnique and HEC Paris, speak on AI and cybersecurity at RSA, Black Hat, and DEF CON, and was named to the Forbes 30 Under 30. (There's a fuller bio at the back of the book.)
+I'm [Antoine Carossio](https://caross.io), co-founder and CTO of Escape, a cybersecurity company. I went through Y Combinator in the **W23** batch. Before Escape I was an AI researcher at Apple and a penetration tester for the French Ministry for the Armed Forces; I hold a double master's from École Polytechnique and HEC Paris, speak on AI and cybersecurity at RSA, Black Hat, and DEF CON, and was named to the Forbes 30 Under 30. (There's a fuller bio at the back of the book.)
 
 Since my own batch, I've mentored quite a few startups that got into YC. This guide is constantly evolving: I'm writing it as the most recent and accurate compilation of the remarks, patterns, and lessons I've noticed about getting admitted. It's a rigorous, methodical approach.
 
@@ -31,6 +31,8 @@ YC will do nothing in your place. They will simply move you from being a student
 
 No. You need to show that you understand and are actively working with your persona. It doesn't have to be the top-tier persona in the Bay Area; it can be a handful of personas in companies similar to the ones you'd find in the Bay. What matters more is demonstrating your methodology for building a startup and finding PMF: showing that you already have the right mindset (see above) and that you're ready to apply it in the Bay.
 
+How do you find those first customers? By hand. Paul Graham, YC's co-founder, calls [recruiting users manually](https://paulgraham.com/ds.html) the most common unscalable thing founders have to do at the start, and he is just as clear that you can't hire someone to do the selling for you: "You have to do sales yourself initially." Being able to describe exactly how you found and won your first few users is evidence, even before there is revenue.
+
 <!-- part: The Written Application -->
 
 <!-- chapter: Apply Now, and at Every Batch -->
@@ -43,11 +45,13 @@ The strategy is always the same:
 
 1. **Problem.** Show that your conversations with customers surfaced a real, specific problem you're solving (product and business model).
 2. **Team / founder-market fit.** Show why *you*, specifically, are the right people to solve *this* problem: relevant background, unfair insight, or unusual obsession. YC weights the team almost as heavily as the idea, sometimes more, because the idea will change and the team won't. Don't bury this; make it an explicit pillar.
-3. **Market.** Show how big the upside is if you solve it (business plan).
+3. **Market.** Show how big the upside is if you solve it (business plan). But start narrow. Given the choice between something many people want a little and something a few people want a lot, Paul Graham's advice is to [choose the latter](https://paulgraham.com/startupideas.html). Facebook worked, he argues, because "it started with a small market there was a fast path out of": Harvard, then every other college, then everyone. So show both: the small group that needs you urgently today, and the path from there to a very large market.
 4. **Why YC / why SF.** Show why YC and San Francisco are the obvious way to solve it (capital, network, density of customers and talent).
 5. **Ambition with your feet on the ground.** Show that you're extremely ambitious but grounded in reality.
 
 On top of these, YC looks hard at **traction and momentum**, and momentum matters more than absolute numbers. "We have $5k MRR" says less than "we went from 0 to $5k MRR in three weeks, growing 30% week over week." If you have users, revenue, or a fast build-measure-learn loop, lead with the *rate of change*. If you have no numbers yet, your traction *is* your customer learning velocity: how many people you've talked to, what you learned, and how fast you're iterating.
+
+What does good look like? Paul Graham's [reference numbers](https://paulgraham.com/growth.html) are 5% to 7% a week for good growth and 10% a week for exceptional growth, measured on revenue, or on active users if you aren't charging yet. Read them as an order of magnitude, not an admission bar: they date from 2012 and describe companies *during* the batch. And a percentage on a tiny base proves little by itself, so always give the absolute numbers next to it.
 
 If you're ever in doubt or feel trapped, whatever the question, go back to the customer (or to a specific customer conversation) and build a logical line of reasoning that answers the question starting from something connected to the customer. But returning to the customer is a way to *reason*, not a way to *dodge*: still answer the actual question that was asked (see the interview section).
 
@@ -59,7 +63,36 @@ More broadly, team risk is one of the first things investors evaluate. They are 
 
 The best signal is a team that has already done hard things together: nailed CTFs or hackathons, survived some intense project, built a product, shipped research, worked at the same company, or sold to customers. The second-best signal is that you have known each other long enough for the relationship to be credible. If you met three weeks ago on a cofounder matching platform, you need to work harder to show why this is not a temporary arrangement.
 
-Solo founders can get in, but the bar is usually higher. Startups require convincing people constantly: cofounders, users, candidates, journalists, investors. If you cannot convince even one strong person to join you at the beginning, investors will wonder whether you can convince the next hundred people later. If you apply solo, compensate with unusually strong founder-market fit, technical ability, traction, or proof that you can execute without waiting for anyone.
+Solo founders can get in, but the bar is usually higher. Startups require convincing people constantly: cofounders, users, candidates, journalists, investors. If you cannot convince even one strong person to join you at the beginning, investors will wonder whether you can convince the next hundred people later. Paul Graham is blunter: he calls a single founder ["a vote of no confidence"](https://paulgraham.com/startupmistakes.html), because it probably means you couldn't talk any of your friends into it, and they are the people who know you best. If you apply solo, compensate with unusually strong founder-market fit, technical ability, traction, or proof that you can execute without waiting for anyone.
+
+<!-- chapter: Pick the Story Only You Could Tell -->
+
+When a question is about you rather than the company, answer with one story, not a résumé. Paul Graham calls the question about something impressive each founder has built or achieved [the most important one on the application](https://www.ycombinator.com/howtoapply), and he advises against answering it with the startup itself: they already know you built that.
+
+To find the story, list five moments that explain why you are the person to build this company, then cut every one that another applicant could have written. Keep the one with real stakes, an obstacle you didn't expect, and a concrete outcome, even if the outcome was a failure you learned from. Then tell it in three beats: what happened, what *you* specifically did, and how it led to this company.
+
+Here is mine:
+
+> At 14, I got into my high school's grading system. I had read and write access to the grades and teacher comments of every student in the school. I only ever read them.
+>
+> I didn't know the system was run by a company in Paris that served far more schools than mine, so I bragged about it to my friends. Then I found out the company had sued me and the Paris cybercrime police had opened an investigation. It lasted a year.
+>
+> My principal stood up for me. I was a very good student and I'd been completely open about what I did, so I wasn't expelled. I did technical community service for the school instead. Since I had only read the data, the prosecutor and the company dropped the case, and it left no record.
+>
+> I've loved cybersecurity ever since. Later I did penetration testing for the French Ministry for the Armed Forces, studied AI and cybersecurity at Polytechnique, and worked on AI at Apple before co-founding Escape, where we now build AI agents that find exactly this kind of bug.
+
+I'm not suggesting you go and do the same. Look at how it's built:
+
+- It starts at the moment something happened, not with "I've always been passionate about computers."
+- The details are specific: 14 years old, read and write access, a year-long investigation.
+- It includes the unflattering part. I bragged, and I got caught.
+- It ends on the company. By the last sentence, you know why I work on security, and the credentials read as a consequence of the story instead of a list.
+
+In the application itself, compress it. A one or two sentence version could be: "At 14, I got read and write access to every grade in my high school, which earned me a year-long police investigation, later dropped. Today I build AI agents that find that kind of bug before someone else does." Keep the long version for when they ask.
+
+Your story doesn't need the police in it. Three days spent chasing one bug can say more than a hardship story. What matters is that it's true, that it's specific, and that nobody else could have written it.
+
+One related question deserves its own preparation: the time you most successfully hacked some *non-computer* system to your advantage. (The form changes between batches, so check whether it's on yours.) Note the "non-computer": my story above would not answer it. The question is about [beating the system, not breaking into computers](https://paulgraham.com/founders.html), and Paul Graham wrote that a good enough answer made him take a second look at applications that otherwise seemed unpromising. Pick something clever and a little cheeky, but never dishonest.
 
 <!-- chapter: Show That You Have an AI Operating System -->
 
@@ -80,11 +113,38 @@ Answer every long-text question the same way:
 
 Put yourself in the head of an examiner who reviews hundreds or thousands of applications a month. This format lets them grasp your project at a glance and dig into the details only if they want to.
 
+The TL;DR only works if it's in plain words. Your first sentence should say what you're building so matter-of-factly that a stranger could describe it back to you. In [his own guide to applying](https://www.ycombinator.com/howtoapply), which you should read in full, Paul Graham says YC is "immune to marketing-speak," and suggests describing the project as a variant of something the reader already knows: "It's like Wikipedia, but within an organization." A description that is slightly too narrow beats one that is grand and vague.
+
+If an answer sounds stiff, explain it out loud to someone, record it, and edit the transcript. Then cut every word you don't need.
+
+Before submitting, give the application to a few founders, ideally including one who got into YC and one who didn't. Don't ask them whether it's good. Ask: "What does my company do?", "Where did you stop reading?", and "What felt fake?"
+
 <!-- chapter: Specificity Is the Universal Tell -->
 
 If you remember one thing, remember this: vague founders lose, specific founders win. Specificity is the single strongest signal that you're actually doing the work, and its absence is the fastest way to look like every other rejected applicant.
 
 "We talked to customers and there's strong demand" is worthless; it's what everyone writes. Compare: "I spoke to 14 heads of security; 9 said they currently solve this with a spreadsheet and a contractor; 2 are already paying us $X/month." The second version proves the problem, the persona, the willingness to pay, and your work ethic in one sentence. Every pillar of the framework above gets sharper when you replace adjectives ("huge market," "strong traction," "great team") with concrete numbers, names, and facts. When in doubt, add a specific.
+
+<!-- chapter: Name the Obstacle Before They Do -->
+
+Every idea has an obvious weakness, and the reviewer will find it in a couple of minutes. The instinct is to hide it. Do the opposite. Paul Graham's advice is that it's ["better to disclose all the flaws in your idea than to try to conceal them"](https://www.ycombinator.com/howtoapply), because if they think of a problem you don't mention, they'll assume you haven't thought of it.
+
+Serious obstacles don't disqualify you; seeming unaware of them does. So name the biggest one, then give your theory for getting a first foothold anyway: "Selling to large banks normally takes a year, so we start with fintechs, where the security lead can sign alone."
+
+Do the same with competitors. Say who they are and what you understand that they don't. "Better designed and easier to use" is not an insight: whoever built the existing product was trying to do that too.
+
+<!-- chapter: The One-Minute Video -->
+
+Don't skip the founder video. Paul Graham wrote that, statistically, YC is [much more likely to interview](https://www.ycombinator.com/howtoapply) people who submit one. That's a correlation, and serious applicants are probably more likely to record one, but it costs you an hour.
+
+[YC's instructions](https://www.ycombinator.com/video) are short, so follow them exactly:
+
+- One minute long.
+- Nothing except the founders talking: no demo, no promotional video. The demo has its own place in the application.
+- All the founders in the video. If you can't be in the same room, record a video call.
+- No script. Use bullet points and talk as you would to a friend.
+
+Introduce yourselves, say what you're building and why, and stop. They want to hear how you communicate, so a polished launch video misses the point. The same page links to videos from companies that got in; watch a few before recording yours.
 
 <!-- part: The Interview -->
 
@@ -153,12 +213,34 @@ Comments (make sure to tell us how you know the founder(s)):
 
 <!-- closing: Any Questions? -->
 
-This guide will keep evolving as I notice new patterns. If it helped, or if you want a second pair of eyes on your application, reach out. I read every message, and I've helped a number of founders sharpen the exact things this book covers.
+This guide will keep evolving as I notice new patterns. If something is unclear, wrong, or out of date, tell me: [caross.io/contact](https://caross.io/contact/).
 
-Contact me on LinkedIn: [linkedin.com/in/acarossio](https://www.linkedin.com/in/acarossio), or reach out through my contact page at [caross.io/contact](https://caross.io/contact/). You'll find more of my writing on AI and security at [caross.io](https://caross.io).
+It is free to read, share, translate, and adapt, as long as you credit me, say what you changed, don't use it commercially, and keep the same license ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)). The source and the latest version of this PDF are at [github.com/iCarossio/y-combinator](https://github.com/iCarossio/y-combinator), and corrections are welcome there too.
 
-This guide is **free and open source**. The full source lives on GitHub at [github.com/iCarossio/y-combinator](https://github.com/iCarossio/y-combinator). If it helped you, please star the repository: it's the simplest way to help other founders find it.
+If it helped you, please [star the repository](https://github.com/iCarossio/y-combinator). It helps other founders find it.
+
+One more thing: I'm a YC alum, so I can submit the recommendation form from the previous chapter, and I'm happy to do it for strong founders with a clear, specific application. If you'd like me to consider yours, fill in the template with your own answers and send it to me with your application, through [my contact page](https://caross.io/contact/) or [LinkedIn](https://www.linkedin.com/in/acarossio). I'll be honest in the form about how well I know you.
+
+<!-- closing: References -->
+
+### From Y Combinator
+
+- Paul Graham, [*How to Apply to Y Combinator*](https://www.ycombinator.com/howtoapply). If you read only one thing besides this guide, read this.
+- Y Combinator, [*The Application Video*](https://www.ycombinator.com/video).
+- Y Combinator, [*Requests for Startups: Company Brain*](https://www.ycombinator.com/rfs#company-brain).
+
+### Essays by Paul Graham
+
+- [*The 18 Mistakes That Kill Startups*](https://paulgraham.com/startupmistakes.html), 2006.
+- [*What We Look for in Founders*](https://paulgraham.com/founders.html), 2010.
+- [*Startup = Growth*](https://paulgraham.com/growth.html), 2012.
+- [*How to Get Startup Ideas*](https://paulgraham.com/startupideas.html), 2012.
+- [*Do Things that Don't Scale*](https://paulgraham.com/ds.html), 2013.
+
+### Books and further reading
+
+- Chris Voss, [*Never Split the Difference*](https://www.blackswanltd.com/never-split-the-difference), on making sure you understand the question.
+- Paul Graham, [*Hackers & Painters*](https://paulgraham.com/hackpaint.html), his book of essays. Not quoted here, but a good way into how he thinks.
+- Y Combinator, [*YC Interview Guide*](https://www.ycombinator.com/interviews). Not quoted here either, but read it before your interview.
 
 <!-- author: About the Author -->
-
-<!-- escape: About Escape -->

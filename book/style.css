@@ -243,13 +243,6 @@ hr {
 }
 .cover__author .who { font-size: 16pt; font-weight: 800; letter-spacing: -0.01em; }
 .cover__author .who span { display: block; font-size: 10pt; font-weight: 600; color: var(--yc-deep); margin-top: 3pt; line-height: 1.25; }
-.cover__escape {
-  position: absolute; bottom: 0.55in; left: 0.55in; right: 0.55in;
-  border-top: 0.8pt solid #eee; padding-top: 0.18in;
-  display: flex; align-items: center; gap: 0.16in;
-}
-.cover__escape span { font-size: 8.5pt; font-weight: 500; color: var(--soft); letter-spacing: 0.01em; }
-.cover__escape img { height: 13pt; color: var(--ink); }
 .cover__bigY {
   position: absolute; right: -0.9in; bottom: 2.1in;
   font-family: var(--serif);
@@ -311,19 +304,13 @@ hr {
 }
 .backcover__author p { font-size: 9pt; line-height: 1.42; color: var(--soft); text-align: left; }
 .backcover__author strong { color: var(--ink); }
-.backcover__brand {
-  position: absolute; left: 0.55in; right: 0.55in; bottom: 0.78in;
-  border-top: 0.8pt solid #eee; padding-top: 0.16in;
-  display: flex; align-items: center; gap: 0.16in;
-}
-.backcover__brand span { font-size: 8.5pt; font-weight: 500; color: var(--soft); }
-.backcover__brand img { height: 13pt; }
 .backcover__foot {
   position: absolute; left: 0; right: 0; bottom: 0;
   height: 0.55in; background: #1a1a1a; color: #fff;
   display: flex; align-items: center; justify-content: center;
   font-size: 9pt; letter-spacing: 0.03em;
 }
+.backcover__foot a { border: 0; }
 .backcover .yc-badge {
   display: inline-flex; align-items: center; justify-content: center;
   width: 20pt; height: 20pt; background: #fff; color: var(--yc);
@@ -331,7 +318,7 @@ hr {
 }
 
 /* ============================================================================
-   ABOUT THE AUTHOR  /  ABOUT ESCAPE  (back matter)
+   ABOUT THE AUTHOR  (back matter)
    ========================================================================== */
 .aboutauthor .author-card {
   display: flex; align-items: center; gap: 0.3in;
@@ -355,15 +342,6 @@ hr {
 .aboutauthor .body > p:first-of-type::first-letter { all: unset; }
 .aboutauthor .body > p:first-of-type { text-indent: 0; }
 
-.aboutescape .escape-mark { text-align: center; margin: 0.2in 0 0.4in; }
-.aboutescape .escape-mark img { height: 30pt; }
-.aboutescape .escape-body { max-width: 4in; margin: 0 auto; }
-.aboutescape .escape-body > p:first-of-type::first-letter { all: unset; }
-.aboutescape .escape-body > p:first-of-type { text-indent: 0; }
-.aboutescape .escape-cta {
-  margin-top: 1.2em; text-align: center; text-indent: 0;
-  font-family: var(--sans); font-weight: 700; font-size: 11pt; color: var(--yc-deep);
-}
 
 /* ============================================================================
    FRONT MATTER PAGES
@@ -413,7 +391,7 @@ hr {
   font-weight: 700;
   font-size: 17pt;
   text-align: center;
-  margin: 0.4in 0 0.5in;
+  margin: 0.15in 0 0.3in;
 }
 .toc ol { list-style: none; margin: 0; padding: 0; }
 .toc .toc-part {
@@ -423,9 +401,9 @@ hr {
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--yc-deep);
-  margin: 18pt 0 6pt;
+  margin: 12pt 0 4pt;
 }
-.toc .toc-entry { margin: 5pt 0; font-size: 11pt; }
+.toc .toc-entry { margin: 3pt 0; font-size: 11pt; }
 .toc .toc-entry a {
   display: flex;
   align-items: baseline;
@@ -539,60 +517,6 @@ section.chapter > .body > p:first-of-type,
 section.matter  > .body > p:first-of-type { text-indent: 0; }
 
 .body > p + p { text-indent: 1.4em; }
-
-/* Recurring call-to-action callout (end of each chapter) */
-.cta {
-  break-inside: avoid;
-  margin: 1.8em 0 0.3em;
-  padding: 0.62em 0.85em 0.7em;
-  background: #fff7f1;
-  border: 0.8pt solid #ffd9bf;
-  border-left: 3pt solid var(--yc);
-  border-radius: 5px;
-  font-family: var(--sans);
-}
-.cta__title {
-  font-size: 10.5pt;
-  font-weight: 800;
-  letter-spacing: -0.01em;
-  color: var(--ink);
-}
-.cta__text {
-  text-align: left;
-  text-indent: 0 !important;
-  font-size: 9pt;
-  line-height: 1.42;
-  color: #4a4a4a;
-  margin: 4pt 0 7pt;
-  hyphens: none;
-}
-.cta__action {
-  display: flex;
-  align-items: center;
-  gap: 6pt;
-  font-size: 9.5pt;
-  font-weight: 700;
-  color: var(--yc-deep);
-}
-.cta__action a { border: 0; color: inherit; }
-.cta__in {
-  display: inline-flex; align-items: center; justify-content: center;
-  width: 14pt; height: 14pt;
-  background: #0a66c2; color: #fff;
-  border-radius: 3px;
-  font-size: 8pt; font-weight: 700; line-height: 1;
-  font-family: var(--sans);
-}
-.cta__contact {
-  font-weight: 400;
-}
-.cta__contact a { color: var(--yc-deep); border: 0; }
-.cta__contact::before {
-  content: "·";
-  margin-right: 6pt;
-  font-weight: 400;
-  color: var(--soft);
-}
 
 /* End-of-book mark */
 .colophon-end {

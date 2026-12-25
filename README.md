@@ -7,10 +7,10 @@
 <p align="center"><em>A methodical, reverse-engineered guide to the application and the interview.</em></p>
 
 <p align="center">
-  <a href="dist/How-to-Get-Into-Y-Combinator.pdf"><strong>📕 Download the book (PDF)</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://caross.io">caross.io</a>
+  <a href="https://github.com/iCarossio/y-combinator/releases/latest/download/How-to-Get-Into-Y-Combinator.pdf"><strong>📕 Download the book (PDF)</strong></a>
 </p>
+
+<p align="center">Free to read, share, and adapt for non-commercial use (CC BY-NC-SA 4.0). If it helps you, please ⭐ star this repository: it helps other founders find it.</p>
 
 <p align="center">
   <a href="dist/How-to-Get-Into-Y-Combinator.pdf">
@@ -22,7 +22,7 @@
 
 ## About
 
-A short, opinionated book on getting into Y Combinator, written by [Antoine Carossio](https://caross.io), co-founder & CTO of [Escape](https://escape.tech) (YC W23, $18M Series A), Forbes 30 Under 30, ex-Apple AI researcher, and a speaker on AI & cybersecurity at RSA, Black Hat, and DEF CON. It treats YC selection the way you'd treat any competitive entrance exam: a process you can reverse-engineer and prepare for. It covers the written application, the PMF framework behind answering any question, specificity, recommendations, and the interview.
+A short, opinionated book on getting into Y Combinator, written by [Antoine Carossio](https://caross.io), co-founder & CTO of [Escape](https://escape.tech) (YC W23), Forbes 30 Under 30, ex-Apple AI researcher, and a speaker on AI & cybersecurity at RSA, Black Hat, and DEF CON. It treats YC selection the way you'd treat any competitive entrance exam: a process you can reverse-engineer and prepare for. It covers the written application, the PMF framework behind answering any question, specificity, recommendations, and the interview.
 
 The prose lives in plain Markdown and is typeset into a polished, book-style PDF automatically.
 
@@ -74,9 +74,16 @@ book/content.md   ──▶  book/build.mjs  ──▶  build/book.html  ──�
 
 Then run `npm run build`.
 
-## Questions?
+## Corrections
 
-Contact me on LinkedIn: [linkedin.com/in/acarossio](https://www.linkedin.com/in/acarossio), or reach out through my contact page at [caross.io/contact](https://caross.io/contact/).
+If something is unclear, wrong, or out of date, open an issue or a pull request.
+
+## License
+
+- **The book** (the text in `book/content.md` and `book/book.config.json`, the cover, and the PDF): [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), full text in [LICENSE](LICENSE). You can share, translate, and adapt it for non-commercial purposes, as long as you credit Antoine Carossio, indicate your changes, and keep the same license. For commercial use, [ask me](https://caross.io/contact/).
+- **The build code** (`book/*.mjs`, `book/style.css`, `build.sh`, and the CI workflow): [MIT](LICENSE-CODE).
+
+Neither license covers the author's photo, the Y Combinator and Escape names and logos, or passages quoted from other authors. The bundled fonts (EB Garamond, Inter) are under the SIL Open Font License.
 
 ---
 
