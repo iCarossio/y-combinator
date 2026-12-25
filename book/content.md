@@ -98,7 +98,7 @@ One related question deserves its own preparation: the time you most successfull
 
 YC partners have explicitly told me they look for companies with strong, modern AI processes. Writing "we use AI" in the application won't convince them. Show the actual system your company runs on, and how it lets you learn, build, and decide faster than the average startup.
 
-There are two separate layers. For coding, you should know how to use Claude or Codex with an agentic harness like [gstack](https://github.com/garrytan/gstack): specs, implementation, review, QA, documentation, and parallel engineering work. For company memory, you should understand the [Company Brain](https://www.ycombinator.com/rfs#company-brain) idea: OpenClaw or Hermes connected to [gBrain](https://github.com/garrytan/gbrain), so customer calls, emails, Slack threads, tickets, decisions, and product context become structured knowledge that agents can reuse.
+There are two separate layers. For coding, you should know how to use Claude or Codex with an agentic harness like [gstack](https://github.com/garrytan/gstack): specs, implementation, review, QA, documentation, and parallel engineering work. For company memory, you should understand the [Company Brain](https://www.ycombinator.com/rfs#company-brain) idea: customer calls, emails, Slack threads, tickets, decisions, and product context become structured knowledge that agents can reuse. You can build it yourself with OpenClaw or Hermes connected to [gBrain](https://github.com/garrytan/gbrain), or start from a commercial agent such as Grok Bot, OpenAI's dots, or Claude Duet. These products change fast, so pick whichever connects to the tools you already use.
 
 This is a real signal because YC reads thousands of applications with similar ideas. The team that can show a faster learning loop is more credible than the team that just claims it will execute well. "We talked to 20 customers" is good. "Every customer call is ingested into our company brain, tagged by persona and pain point, connected to the relevant tickets, and used to generate the next product experiment" is much better.
 
@@ -131,6 +131,8 @@ Every idea has an obvious weakness, and the reviewer will find it in a couple of
 
 He says YC doesn't mind serious obstacles, as long as you're aware of them and have a theory for overcoming them. So name the biggest one, then explain how you'll get a first foothold anyway: "Selling to large banks normally takes a year, so we start with fintechs, where the security lead can sign alone."
 
+One way to do this is the *accusation audit*, from Chris Voss's [*Never Split the Difference*](https://www.blackswanltd.com/never-split-the-difference). Before a negotiation, you list the worst things the other side could say about you, then say them first, which takes the sting out. Before you apply, write down every harsh thing a partner could think about your company ("the market is too small," "Google will do this," "they've never sold anything"), then address the most serious ones in the application. Keep the full list for the interview.
+
 Do the same with competitors. Say who they are and what you understand that they don't. "Better designed and easier to use" is not an insight: whoever built the existing product was trying to do that too.
 
 <!-- chapter: The One-Minute Video -->
@@ -161,7 +163,7 @@ When necessary, don't hesitate to say things like:
 - "It seems like you want to know whether…"
 - "To make sure I'm relevant, can you confirm you're asking about…?"
 
-(See Chris Voss, [*Never Split the Difference*](https://www.blackswanltd.com/never-split-the-difference).)
+(This also comes from Chris Voss's [*Never Split the Difference*](https://www.blackswanltd.com/never-split-the-difference), like the accusation audit in the chapter on naming the obstacle.)
 
 <!-- chapter: When Trapped, Return to the Customer -->
 
@@ -225,7 +227,7 @@ One more thing: I'm a YC alum, so I can submit the recommendation form from the 
 
 ### From Y Combinator
 
-- Paul Graham, [*How to Apply to Y Combinator*](https://www.ycombinator.com/howtoapply). If you read only one thing besides this guide, read this.
+- Paul Graham, [*How to Apply to Y Combinator*](https://www.ycombinator.com/howtoapply). Read this one first.
 - Y Combinator, [*The Application Video*](https://www.ycombinator.com/video).
 - Y Combinator, [*Requests for Startups: Company Brain*](https://www.ycombinator.com/rfs#company-brain).
 
@@ -239,8 +241,9 @@ One more thing: I'm a YC alum, so I can submit the recommendation form from the 
 
 ### Books and further reading
 
-- Chris Voss, [*Never Split the Difference*](https://www.blackswanltd.com/never-split-the-difference), on making sure you understand the question.
-- Paul Graham, [*Hackers & Painters*](https://paulgraham.com/hackpaint.html), his book of essays. Not quoted here, but a good way into how he thinks.
-- Y Combinator, [*YC Interview Guide*](https://www.ycombinator.com/interviews). Not quoted here either, but read it before your interview.
+- Chris Voss, [*Never Split the Difference*](https://www.blackswanltd.com/never-split-the-difference), for the accusation audit and for making sure you understand the question.
+- Erin Meyer, [*The Culture Map*](https://erinmeyer.com/books/the-culture-map/). If you're not from the US, read it before you pitch Americans.
+- Paul Graham, [*Hackers & Painters*](https://paulgraham.com/hackpaint.html), his book of essays.
+- Y Combinator, [*YC Interview Guide*](https://www.ycombinator.com/interviews). Read it before your interview.
 
 <!-- author: About the Author -->

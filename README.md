@@ -7,16 +7,21 @@
 <p align="center"><em>A methodical, reverse-engineered guide to the application and the interview.</em></p>
 
 <p align="center">
-  <a href="https://github.com/iCarossio/y-combinator/releases/latest/download/How-to-Get-Into-Y-Combinator.pdf"><strong>📕 Download the book (PDF)</strong></a>
+  <a href="https://github.com/iCarossio/y-combinator/releases/latest/download/How-to-Get-Into-Y-Combinator.pdf"><img src="https://img.shields.io/badge/Download_the_book-Free_PDF-FF6600?style=for-the-badge&labelColor=1a1a1a" alt="Download the book (free PDF)" height="48"></a>
 </p>
-
-<p align="center">Free to read, share, and adapt for non-commercial use (CC BY-NC-SA 4.0). If it helps you, please ⭐ star this repository: it helps other founders find it.</p>
 
 <p align="center">
-  <a href="dist/How-to-Get-Into-Y-Combinator.pdf">
-    <img src="assets/cover-preview.png" alt="Book cover" width="360">
+  <strong>⭐ The book is free. The only thing I ask in return is a star.</strong><br>
+  Click <strong>Star</strong> at the top right of this page: it takes a second and helps other founders find the guide.
+</p>
+
+<p align="center">
+  <a href="https://github.com/iCarossio/y-combinator/releases/latest/download/How-to-Get-Into-Y-Combinator.pdf">
+    <img src="assets/cover-preview.png" alt="Book cover: download the PDF" width="360">
   </a>
 </p>
+
+<p align="center"><sub>Free to read, share, and adapt for non-commercial use (<a href="LICENSE">CC BY-NC-SA 4.0</a>).</sub></p>
 
 ---
 
