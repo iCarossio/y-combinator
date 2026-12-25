@@ -4,17 +4,17 @@
 
 I'm [Antoine Carossio](https://caross.io), co-founder and CTO of Escape, a cybersecurity company. I went through Y Combinator in the **W23** batch. Before Escape I was an AI researcher at Apple and a penetration tester for the French Ministry for the Armed Forces; I hold a double master's from École Polytechnique and HEC Paris, speak on AI and cybersecurity at RSA, Black Hat, and DEF CON, and was named to the Forbes 30 Under 30. (There's a fuller bio at the back of the book.)
 
-Since my own batch, I've mentored quite a few startups that got into YC. This guide is constantly evolving: I'm writing it as the most recent and accurate compilation of the remarks, patterns, and lessons I've noticed about getting admitted. It's a rigorous, methodical approach.
+Since my own batch, I've mentored quite a few startups that got into YC. This guide collects what I've noticed about getting admitted, and I keep updating it as I learn more.
 
 I also treat YC the way I've treated every other competitive selection process I've been through. I'm used to high-stakes entrance exams, having passed some of the most selective ones in France. YC is just another one: a process you can reverse-engineer and prepare for.
 
-> **Context for non-French readers.** France selects its top students through *concours*: brutal, standardized entrance exams that gate admission to its elite *grandes écoles*. The two I went through are among the most competitive in the world: [École Polytechnique](https://en.wikipedia.org/wiki/%C3%89cole_Polytechnique) (the country's foremost engineering school, founded 1794, historically run by the Ministry of Defence) and [HEC Paris](https://en.wikipedia.org/wiki/HEC_Paris) (its leading business school). The relevant point isn't the prestige, it's that these are exams with discernible patterns, and YC's selection is no different.
+> **Context for non-French readers.** France selects its top students through *concours*: brutal, standardized entrance exams that gate admission to its elite *grandes écoles*. The two I went through are among the most competitive in the world: [École Polytechnique](https://en.wikipedia.org/wiki/%C3%89cole_Polytechnique) (the country's foremost engineering school, founded 1794, historically run by the Ministry of Defence) and [HEC Paris](https://en.wikipedia.org/wiki/HEC_Paris) (its leading business school). I mention them because these exams have patterns you can learn, and so does YC's selection.
 
 ### Why go to YC?
 
 Every young entrepreneur tells me about "their idea" and asks whether I "can give feedback on their solution." They've been building it for weeks or months and they're looking for "people to test it and give feedback." I genuinely tell them I can't help with that: that helping would be dishonest and could even kill their project. The reason is that I am not their persona (except, obviously, when I am, which is a completely different situation).
 
-That's the default framing of almost everyone junior starting a company. It's the framing you must avoid: in my experience, it gets applications rejected almost every time.
+Almost everyone junior starting a company frames things this way. Avoid it: in my experience, it gets applications rejected almost every time.
 
 Product-market fit: the only goal of an entrepreneur is to solve a problem (or create value) for a specific category of person (the "persona") inside a specific category of company (the "ICP"). To that end, they offer a solution (the product or service) that the customer is willing to pay for (the ACV). This is the "business model." You must ensure that the number of personas within your ICP, multiplied by the ACV, is large enough to make a lot of money (the market size).
 
@@ -37,14 +37,14 @@ How do you find those first customers? By hand. Paul Graham, YC's co-founder, ca
 
 <!-- chapter: Apply Now, and at Every Batch -->
 
-This is anecdotal (based on what I've seen, not on any official YC policy), but in my experience, applying at every batch is not penalizing. The YC team appears to be good at tracking the progress of projects across applications and comparing your previous one with the new one. Specifically, if they gave you advice (say you made it to the interview but were rejected), my impression is that they check whether you acted on it. Treat this as a working assumption, not a rule: write each application as if the reviewer remembers the last one, and show what changed.
+This is anecdotal (based on what I've seen, not on any official YC policy), but in my experience, applying at every batch is not penalizing. The YC team appears to be good at tracking the progress of projects across applications and comparing your previous one with the new one. Specifically, if they gave you advice (say you made it to the interview but were rejected), my impression is that they check whether you acted on it. I can't prove it, but it's a safe assumption: write each application as if the reviewer remembers the last one, and show what changed.
 
 <!-- chapter: The PMF Framework: Answer Any Question the Right Way -->
 
 The strategy is always the same:
 
 1. **Problem.** Show that your conversations with customers surfaced a real, specific problem you're solving (product and business model).
-2. **Team / founder-market fit.** Show why *you*, specifically, are the right people to solve *this* problem: relevant background, unfair insight, or unusual obsession. YC weights the team almost as heavily as the idea, sometimes more, because the idea will change and the team won't. Don't bury this; make it an explicit pillar.
+2. **Team / founder-market fit.** Show why *you*, specifically, are the right people to solve *this* problem: relevant background, unfair insight, or unusual obsession. YC weights the team almost as heavily as the idea, sometimes more, because the idea will change and the team won't. Say it explicitly.
 3. **Market.** Show how big the upside is if you solve it (business plan). But start narrow. Given the choice between something many people want a little and something a few people want a lot, Paul Graham's advice is to [choose the latter](https://paulgraham.com/startupideas.html). Facebook worked, he argues, because "it started with a small market there was a fast path out of": Harvard, then every other college, then everyone. So show both: the small group that needs you urgently today, and the path from there to a very large market.
 4. **Why YC / why SF.** Show why YC and San Francisco are the obvious way to solve it (capital, network, density of customers and talent).
 5. **Ambition with your feet on the ground.** Show that you're extremely ambitious but grounded in reality.
@@ -53,13 +53,13 @@ On top of these, YC looks hard at **traction and momentum**, and momentum matter
 
 What does good look like? Paul Graham's [reference numbers](https://paulgraham.com/growth.html) are 5% to 7% a week for good growth and 10% a week for exceptional growth, measured on revenue, or on active users if you aren't charging yet. Read them as an order of magnitude, not an admission bar: they date from 2012 and describe companies *during* the batch. And a percentage on a tiny base proves little by itself, so always give the absolute numbers next to it.
 
-If you're ever in doubt or feel trapped, whatever the question, go back to the customer (or to a specific customer conversation) and build a logical line of reasoning that answers the question starting from something connected to the customer. But returning to the customer is a way to *reason*, not a way to *dodge*: still answer the actual question that was asked (see the interview section).
+If you're ever in doubt or feel trapped, whatever the question, go back to the customer (or to a specific customer conversation) and build a logical line of reasoning that answers the question starting from something connected to the customer. You still have to answer the actual question that was asked (see the interview section).
 
 <!-- chapter: The Team Still Matters -->
 
 A question I get a lot: in an AI-native world, do you still need a technical or product person on the founding team? Yes. YC still likes teams with at least one engineer or deeply technical product builder. AI makes small teams much more powerful, but it does not remove the need for someone who can judge technical tradeoffs, ship, debug, and understand what is actually possible.
 
-More broadly, team risk is one of the first things investors evaluate. They are not only asking whether the idea is good; they are asking whether this exact group of people can survive the stress of building it. Cofounder conflict kills a lot of startups. If your team looks fragile, unclear, or randomly assembled, that creates doubt even if the idea is strong.
+More broadly, team risk is one of the first things investors evaluate. Even when they like the idea, they want to know whether this exact group of people can survive the stress of building it. Cofounder conflict kills a lot of startups. If your team looks fragile, unclear, or randomly assembled, that creates doubt even if the idea is strong.
 
 The best signal is a team that has already done hard things together: nailed CTFs or hackathons, survived some intense project, built a product, shipped research, worked at the same company, or sold to customers. The second-best signal is that you have known each other long enough for the relationship to be credible. If you met three weeks ago on a cofounder matching platform, you need to work harder to show why this is not a temporary arrangement.
 
@@ -90,25 +90,25 @@ I'm not suggesting you go and do the same. Look at how it's built:
 
 In the application itself, compress it. A one or two sentence version could be: "At 14, I got read and write access to every grade in my high school, which earned me a year-long police investigation, later dropped. Today I build AI agents that find that kind of bug before someone else does." Keep the long version for when they ask.
 
-Your story doesn't need the police in it. Three days spent chasing one bug can say more than a hardship story. What matters is that it's true, that it's specific, and that nobody else could have written it.
+Your story doesn't need the police in it. Three days spent chasing one bug can say more than a hardship story. It has to be true, and specific enough that nobody else could have written it.
 
 One related question deserves its own preparation: the time you most successfully hacked some *non-computer* system to your advantage. (The form changes between batches, so check whether it's on yours.) Note the "non-computer": my story above would not answer it. The question is about [beating the system, not breaking into computers](https://paulgraham.com/founders.html), and Paul Graham wrote that a good enough answer made him take a second look at applications that otherwise seemed unpromising. Pick something clever and a little cheeky, but never dishonest.
 
 <!-- chapter: Show That You Have an AI Operating System -->
 
-YC partners have explicitly told me they look for companies with strong, modern AI processes. This does not mean saying "we use AI" in the application. It means showing that your company has an actual operating system for using AI to learn, build, and decide faster than the average startup.
+YC partners have explicitly told me they look for companies with strong, modern AI processes. Writing "we use AI" in the application won't convince them. Show the actual system your company runs on, and how it lets you learn, build, and decide faster than the average startup.
 
 There are two separate layers. For coding, you should know how to use Claude or Codex with an agentic harness like [gstack](https://github.com/garrytan/gstack): specs, implementation, review, QA, documentation, and parallel engineering work. For company memory, you should understand the [Company Brain](https://www.ycombinator.com/rfs#company-brain) idea: OpenClaw or Hermes connected to [gBrain](https://github.com/garrytan/gbrain), so customer calls, emails, Slack threads, tickets, decisions, and product context become structured knowledge that agents can reuse.
 
 This is a real signal because YC reads thousands of applications with similar ideas. The team that can show a faster learning loop is more credible than the team that just claims it will execute well. "We talked to 20 customers" is good. "Every customer call is ingested into our company brain, tagged by persona and pain point, connected to the relevant tickets, and used to generate the next product experiment" is much better.
 
-Does your product itself need to use AI? Not necessarily. That depends on the problem, market, and technical surface. But if two companies are otherwise similar, the more technically innovative and operationally AI-native one is more likely to look like the stronger bet. YC is still a technical organization. The point is broader than adding an AI feature: prove that you are building a state-of-the-art company, not just a normal company with ChatGPT open in another tab.
+Does your product itself need to use AI? Not necessarily. That depends on the problem, market, and technical surface. But if two companies are otherwise similar, the one with the more innovative technology and the better AI processes is more likely to look like the stronger bet. YC is still a technical organization. Whatever your product is, prove that you're more than a normal company with ChatGPT open in another tab.
 
 <!-- chapter: Make It Understandable in Two Minutes, but Deep -->
 
 Answer every long-text question the same way:
 
-- A short, 1–2 sentence TL;DR that directly answers the question.
+- A short TL;DR, one or two sentences long, that directly answers the question.
 - Then a longer development that says the same thing with the relevant details.
 
 Put yourself in the head of an examiner who reviews hundreds or thousands of applications a month. This format lets them grasp your project at a glance and dig into the details only if they want to.
@@ -121,15 +121,15 @@ Before submitting, give the application to a few founders, ideally including one
 
 <!-- chapter: Specificity Is the Universal Tell -->
 
-If you remember one thing, remember this: vague founders lose, specific founders win. Specificity is the single strongest signal that you're actually doing the work, and its absence is the fastest way to look like every other rejected applicant.
+If you remember one thing from this guide, make it this: be specific. It's the strongest signal that you're doing the work, and a vague application looks like every other rejected one.
 
-"We talked to customers and there's strong demand" is worthless; it's what everyone writes. Compare: "I spoke to 14 heads of security; 9 said they currently solve this with a spreadsheet and a contractor; 2 are already paying us $X/month." The second version proves the problem, the persona, the willingness to pay, and your work ethic in one sentence. Every pillar of the framework above gets sharper when you replace adjectives ("huge market," "strong traction," "great team") with concrete numbers, names, and facts. When in doubt, add a specific.
+"We talked to customers and there's strong demand" is worthless; it's what everyone writes. Compare: "I spoke to 14 heads of security; 9 said they currently solve this with a spreadsheet and a contractor; 2 are already paying us $X/month." The second version proves the problem, the persona, the willingness to pay, and your work ethic in one sentence. Every pillar of the framework above gets sharper when you replace adjectives ("huge market," "strong traction," "great team") with concrete numbers, names, and facts.
 
 <!-- chapter: Name the Obstacle Before They Do -->
 
-Every idea has an obvious weakness, and the reviewer will find it in a couple of minutes. The instinct is to hide it. Do the opposite. Paul Graham's advice is that it's ["better to disclose all the flaws in your idea than to try to conceal them"](https://www.ycombinator.com/howtoapply), because if they think of a problem you don't mention, they'll assume you haven't thought of it.
+Every idea has an obvious weakness, and the reviewer will find it in a couple of minutes. It's tempting to hide it, but Paul Graham's advice is that it's ["better to disclose all the flaws in your idea than to try to conceal them"](https://www.ycombinator.com/howtoapply), because if they think of a problem you don't mention, they'll assume you haven't thought of it.
 
-Serious obstacles don't disqualify you; seeming unaware of them does. So name the biggest one, then give your theory for getting a first foothold anyway: "Selling to large banks normally takes a year, so we start with fintechs, where the security lead can sign alone."
+He says YC doesn't mind serious obstacles, as long as you're aware of them and have a theory for overcoming them. So name the biggest one, then explain how you'll get a first foothold anyway: "Selling to large banks normally takes a year, so we start with fintechs, where the security lead can sign alone."
 
 Do the same with competitors. Say who they are and what you understand that they don't. "Better designed and easier to use" is not an insight: whoever built the existing product was trying to do that too.
 
@@ -150,9 +150,9 @@ Introduce yourselves, say what you're building and why, and stop. They want to h
 
 <!-- chapter: Map the Question Space: Don't Memorize -->
 
-The interview is short (around 10 minutes), fast, and highly repetitive: nearly every question is probing the same things (the pillars of the PMF framework above). So map the space. Feed your application to ChatGPT or Claude and have it generate the likely questions and the hardest follow-ups, then make sure you genuinely *know* the answer to each: the numbers, the customer stories, the reasoning.
+The interview is short (around 10 minutes), fast, and highly repetitive: nearly every question is probing the same things (the pillars of the PMF framework above). That makes it easy to prepare for. Feed your application to ChatGPT or Claude and have it generate the likely questions and the hardest follow-ups, then make sure you *know* the answer to each: the numbers, the customer stories, the reasoning.
 
-The trap is over-rehearsing. The interview is deliberately designed to break scripted answers, and partners can hear a memorized pitch instantly; it reads as a red flag, not preparation. Worse, a rehearsed founder answers the question they prepared instead of the one they were asked. So use the prep to find the *gaps in your knowledge*, not to produce canned lines. What's actually being tested is whether you can think and speak about your own business faster and more specifically than anyone else in the room, and you can only do that if you know it cold, not if you've memorized a paragraph.
+The trap is over-rehearsing. The interview is deliberately designed to break scripted answers, and partners can hear a memorized pitch instantly. It's a red flag for them. Worse, a rehearsed founder answers the question they prepared instead of the one they were asked. So use the prep to find the *gaps in your knowledge*. The partners are testing whether you can think and speak about your own business faster and more specifically than anyone else in the room, and for that you need to know it cold.
 
 <!-- chapter: Make Sure You Understand the Question -->
 
@@ -169,15 +169,15 @@ Leave nothing to chance:
 
 - Whatever happens, come back to the pillars above.
 - If you feel trapped, return to the customer, and above all, don't rush into a weak answer (see the PMF framework above).
-- Reasoning from the customer keeps your *content* sound, but it won't save you from *behavioral* red flags. You can still hurt yourself by dodging a direct question, talking over your cofounder, freezing, or hiding bad numbers. So: answer the actual question directly and fast, *then* anchor it in the customer. The framework is your compass, not a place to hide.
+- Reasoning from the customer keeps your *content* sound, but it won't save you from *behavioral* red flags. You can still hurt yourself by dodging a direct question, talking over your cofounder, freezing, or hiding bad numbers. So: answer the actual question directly and fast, *then* anchor it in the customer.
 
 <!-- part: Recommendations -->
 
 <!-- chapter: Get Recommendations -->
 
-Being recommended seems to be a small plus, not a requirement. But if you get recommendations, optimize for *quality*, not volume. The official form (below) explicitly asks how well the recommender knows you and rates you on a strength scale, so the team can read straight through a pile of weak "worth a look" recs from people who barely know you. One strong recommendation from someone who has actually worked with you and rates you a 3 or 4 beats five lukewarm ones. Spend your effort getting a couple of credible, close, enthusiastic alumni to vouch for you specifically.
+Being recommended seems to be a small plus, not a requirement. But if you get recommendations, optimize for *quality*, not volume. The official form (below) explicitly asks how well the recommender knows you and rates you on a strength scale, so the team can read straight through a pile of weak "worth a look" recs from people who barely know you. One strong recommendation from someone who has actually worked with you and rates you a 3 or 4 beats five lukewarm ones. Spend your effort on getting a couple of credible alumni who know you well and are enthusiastic about you.
 
-One constraint that's easy to miss: the recommendation form below can only be submitted by a **YC alumnus**. It isn't open to any well-connected contact; the person vouching for you needs to have actually gone through YC themselves. So be deliberate about who you ask: a founder from a past batch who genuinely knows your work will move the needle far more than an impressive name who has never been through the program.
+The recommendation form below can only be submitted by a **YC alumnus**, so a well-connected contact who never went through YC can't fill it in for you. Ask a founder from a past batch who knows your work, even if you know someone with a more impressive name.
 
 Recommendations can be linked to your application even after the deadline.
 
